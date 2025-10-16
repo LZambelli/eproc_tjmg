@@ -1,0 +1,160 @@
+{
+    "ADILSON DA SILVA": [
+        {
+            "nome_encontrado": "ADILSON DA SILVA",
+            "cpf_cnpj": "035.**********",
+            "processos": [
+                {
+                    "numero": "1066534-23.2025.8.13.0024",
+                    "detalhes": {
+                        "capa_processo": {
+                            "numero": "1066534-23.2025.8.13.0024",
+                            "data_autuacao": "09/10/2025 18:35:47",
+                            "situacao": "MOVIMENTO",
+                            "orgao_julgador": "Juízo da 4ª Vara de Sucessões e Ausência da Comarca de Belo Horizonte",
+                            "juiz": "ANTONIO LEITE DE PADUA",
+                            "classe": "INVENTÁRIO"
+                        },
+                        "assuntos": [],
+                        "partes_representantes": {
+                            "autores": [
+                                "- SANDRA DA SILVA SOUZA   (875.**********) COSME GONÇALVES PEREIRA   MG160156",
+                                "- ADILSON DA SILVA   (035.**********) COSME GONÇALVES PEREIRA   MG160156",
+                                "- CLAUDIA DA SILVA   (045.**********) COSME GONÇALVES PEREIRA   MG160156",
+                                "- ELIANE DA SILVA DE LIMA   (036.**********) COSME GONÇALVES PEREIRA   MG160156",
+                                "- IONE DA SILVA LANA   (996.**********) COSME GONÇALVES PEREIRA   MG160156",
+                                "- JOAO PAULO DA SILVA   (051.**********) COSME GONÇALVES PEREIRA   MG160156",
+                                "- RICARDO ALVES DA SILVA   (067.**********) COSME GONÇALVES PEREIRA   MG160156"
+                            ],
+                            "reus": [
+                                "- MARIA BELA DA SILVA   (752.**********)",
+                                "- GERALDO DA SILVA   (024.**********)"
+                            ]
+                        },
+                        "informacoes_adicionais": {
+                            "Autor manifesta desinteresse na conciliação": "Não",
+                            "Criança e Adolescente": "Não",
+                            "Depósito Judicial": "Não",
+                            "Doença Grave": "Não",
+                            "Grande devedor": "Não",
+                            "Justiça Gratuita": "Requerida",
+                            "Opção por Juízo 100% Digital": "Não",
+                            "Penhora no rosto dos autos": "Não",
+                            "Penhora/apreensão de bens": "Não",
+                            "Pessoa com deficiência": "Não",
+                            "Pessoa enquadrada na LEI 14.289": "Não",
+                            "Petição Urgente": "Não",
+                            "Possui bem associado": "Não",
+                            "Processo Digitalizado": "Não",
+                            "Reconvenção": "Não",
+                            "Réu Preso": "Não",
+                            "Vista Ministério Público": "Não"
+                        },
+                        "eventos": [
+                            {
+                                "evento": "13",
+                                "data_hora": "16/10/2025 04:04:48",
+                                "descricao": "Publicado no DJEN - no dia 16/10/2025 - Refer. ao Evento: 11",
+                                "usuario": "secde",
+                                "documentos": "Evento não gerou documento(s)"
+                            },
+                            {
+                                "evento": "12",
+                                "data_hora": "15/10/2025 02:04:34",
+                                "descricao": "Disponibilizado no DJEN - no dia 15/10/2025 - Refer. ao Evento: 11",
+                                "usuario": "secde",
+                                "documentos": "Evento não gerou documento(s)"
+                            },
+                            {
+                                "evento": "11",
+                                "data_hora": "14/10/2025 13:20:34",
+                                "descricao": "Expedida/certificada a intimação eletrônica Refer.  ao Evento 10 (REQUERENTE -  ELIANE DA SILVA DE LIMA) Prazo: 60 dias Status:ABERTO Data inicial da contagem do prazo: 17/10/2025 00:00:00 Data final: 13/02/2026 23:59:59",
+                                "usuario": "f0248690",
+                                "documentos": "Evento não gerou documento(s)"
+                            },
+                            {
+                                "evento": "10",
+                                "data_hora": "13/10/2025 15:04:52",
+                                "descricao": "Proferido despacho de mero expediente",
+                                "usuario": "t0020412",
+                                "documentos": "DEC1"
+                            },
+                            {
+                                "evento": "9",
+                                "data_hora": "13/10/2025 11:39:09",
+                                "descricao": "Remetidos os Autos (outros motivos) para a Vara/Turma de Origem - DISTRBHE -> BHE 4ª V.ScAs",
+                                "usuario": "f0154450",
+                                "documentos": "Evento não gerou documento(s)"
+                            },
+                            {
+                                "evento": "8",
+                                "data_hora": "13/10/2025 10:45:59",
+                                "descricao": "Conclusos para Despacho",
+                                "usuario": "secautoloc",
+                                "documentos": "Evento não gerou documento(s)"
+                            },
+                            {
+                                "evento": "7",
+                                "data_hora": "13/10/2025 10:45:59",
+                                "descricao": "Expedição de Certidão",
+                                "usuario": "f0154450",
+                                "documentos": "Evento não gerou documento(s)"
+                            },
+                            {
+                                "evento": "6",
+                                "data_hora": "10/10/2025 02:16:18",
+                                "descricao": "Disponibilizado no Diário Eletrônico - Ato Ordinatório - no dia 10/10/2025",
+                                "usuario": "secde",
+                                "documentos": "Evento não gerou documento(s)"
+                            },
+                            {
+                                "evento": "5",
+                                "data_hora": "09/10/2025 18:40:05",
+                                "descricao": "Recebido pelo Distribuidor",
+                                "usuario": "secautoloc",
+                                "documentos": "Evento não gerou documento(s)"
+                            },
+                            {
+                                "evento": "4",
+                                "data_hora": "09/10/2025 18:40:04",
+                                "descricao": "Remetidos os Autos (outros motivos) para Central de Distribuição - BHE 4ª V.ScAs -> DISTRBHE",
+                                "usuario": "secautoloc",
+                                "documentos": "Evento não gerou documento(s)"
+                            }
+                        ]
+                    }
+                }
+            ]
+        }
+    ],
+    "JOÃO DA SILVA MORAES": [
+        {
+            "erro": "Nenhum registro encontrado."
+        }
+    ],
+    "RICARDO DE JESUS": [
+        {
+            "erro": "Nome exato não localizado"
+        }
+    ],
+    "SERGIO FIRMINO DA SILVA": [
+        {
+            "erro": "Nenhum registro encontrado."
+        }
+    ],
+    "HELENA FARIAS DE LIMA": [
+        {
+            "erro": "Nenhum registro encontrado."
+        }
+    ],
+    "PAULO SALIM MALUF": [
+        {
+            "erro": "Nenhum registro encontrado."
+        }
+    ],
+    "PEDRO DE SÁ": [
+        {
+            "erro": "Nenhum registro encontrado."
+        }
+    ]
+}

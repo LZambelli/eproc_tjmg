@@ -1,0 +1,20 @@
+2025-10-16 11:58:12,533 - INFO - Nomes carregados de input/nomes.txt.
+2025-10-16 11:58:23,534 - INFO - Usuário escolheu buscar dados da lista atual.
+2025-10-16 11:58:23,550 - INFO - Iniciando busca no EPROC.
+2025-10-16 11:58:23,550 - INFO - Iniciando busca para o nome: ADILSON DA SILVA
+2025-10-16 11:58:25,862 - INFO - Processo 1066534-23.2025.8.13.0024 consultado com sucesso.
+2025-10-16 11:58:27,862 - INFO - Concluída a consulta para ADILSON DA SILVA.
+2025-10-16 11:58:27,862 - INFO - Iniciando busca para o nome: JOÃO DA SILVA MORAES
+2025-10-16 11:58:27,955 - WARNING - Nenhum registro encontrado para JOÃO DA SILVA MORAES.
+2025-10-16 11:58:27,955 - INFO - Iniciando busca para o nome: RICARDO DE JESUS
+2025-10-16 11:58:28,049 - WARNING - Nome exato não localizado para RICARDO DE JESUS.
+2025-10-16 11:58:28,049 - INFO - Iniciando busca para o nome: SERGIO FIRMINO DA SILVA
+2025-10-16 11:58:28,096 - WARNING - Nenhum registro encontrado para SERGIO FIRMINO DA SILVA.
+2025-10-16 11:58:28,096 - INFO - Iniciando busca para o nome: HELENA FARIAS DE LIMA
+2025-10-16 11:58:28,174 - WARNING - Nenhum registro encontrado para HELENA FARIAS DE LIMA.
+2025-10-16 11:58:28,174 - INFO - Iniciando busca para o nome: PAULO SALIM MALUF
+2025-10-16 11:58:28,283 - WARNING - Nenhum registro encontrado para PAULO SALIM MALUF.
+2025-10-16 11:58:28,283 - INFO - Iniciando busca para o nome: PEDRO DE SÁ
+2025-10-16 11:58:28,361 - WARNING - Nenhum registro encontrado para PEDRO DE SÁ.
+2025-10-16 11:58:28,408 - INFO - Execução concluída com sucesso.
+2025-10-16 11:58:28,424 - INFO - Resultado salvo em output/resultado_eproc.json
